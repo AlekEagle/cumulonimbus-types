@@ -109,6 +109,16 @@ export interface Errors {
     message: string;
   };
 
+  INVALID_PERMISSION_FLAGS_ERROR: {
+    code: 'INVALID_PERMISSION_FLAGS_ERROR';
+    message: string;
+  };
+
+  INVALID_SUBDOMAIN_ERROR: {
+    code: 'INVALID_SUBDOMAIN_ERROR';
+    message: string;
+  };
+
   SUBDOMAIN_NOT_ALLOWED_ERROR: {
     code: 'SUBDOMAIN_NOT_ALLOWED_ERROR';
     message: string;
